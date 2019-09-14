@@ -1,0 +1,26 @@
+Welcome to the VMMenu wiki!
+
+Release History:
+***
+
+
+**v1.4.2, 14-Sep-2019**
+Added a settings page enabling the user to customise the colours of most of the menu elements
+
+**v1.4.1, 14-Sep-2019**
+Tweaked the Hide/Show page as it exhibited quite a bit of flicker on an arcade monitor. I suspect this was due to the amount of text displayed. The number of games displayed has been reduced from 15 to 9.
+
+**v1.4, 11-Sep-2019**
+Added a preliminary "Show/Hide Games" page to settings, this allows customisation of the games list from within the menu itself. Now you can easily hide those games which don't suit your control panel without having to resort to DOS! The ability to select the autostart game was also added to the same screen
+
+**v1.3.3, 09-Sep-2019**
+DanP added code to allow a game to autostart on startup. This allows for a more authentic Arcade Cab experience, without having to resort to editing the AUTOEXEC.BAT file to first run a game.
+
+**v1.3.2, 06-Sep-2019**
+Added "SmartMenu" Navigation option to the settings page
+
+**v1.3.1, 06-Sep-2019**
+Added keycode display to the setting page so you can more easily determine the code for keypresses. These keycodes are used in the vmmenu.cfg file to bind various functions to keypresses.
+
+**01-Sep-2019**
+Code uploaded to GitHub
