@@ -24,3 +24,9 @@ Added keycode display to the setting page so you can more easily determine the c
 
 **01-Sep-2019**
 Code uploaded to GitHub
+
+v1.3, 2011
+
+v1.2, 15-Mar-2011
+Released on ZVG page. This version added spinner support and screen rotation, allowing for use in Tempest cabs
+Added Spinner support
