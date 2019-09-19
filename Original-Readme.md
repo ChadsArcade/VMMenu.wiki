@@ -1,6 +1,6 @@
 I found this doc on an old hard drive, I think it's the documentation that went alongside the menu on the ZVG site. It's dated March 2011, and is preserved here for posterity.
 
-```
+<pre>
 ====================================================
 Vector Mame Menu - a Menu for Vector Mame/ZVG owners
 ====================================================
@@ -628,4 +628,4 @@ VMMenu
 (c) Chad Gray, Dec '09-Mar '11
 
 Thanks for playing :)
-```
+</pre>
