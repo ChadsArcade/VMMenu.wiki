@@ -5,7 +5,7 @@ Release History:
 
 
 
-**VMMenu DOS v1.5, 09-Feb-2020**
+**v1.5, 09-Feb-2020**
 
 New features:
 
