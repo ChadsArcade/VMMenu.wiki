@@ -10,7 +10,7 @@ Unlike MAME, it's not so easy to get a list of supported games for the Vectrex w
 
 Unfortunately, not all games hold the game name in the ROM at this location, home-brew ROMs in particular tend to populate this area of the ROM with messages rather than the game name, so you WILL need to do some manual editing to the cartlist output!
 
-To compile cartlist, simply type:
+The cartlist utility can be found in the Utils directory. To compile cartlist:
 
 `gcc cartlist.c -o cartlist`
 
