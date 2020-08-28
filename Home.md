@@ -3,10 +3,29 @@ Welcome to the VMMenu wiki!
 Release History:
 ***
 
+**v1.6.2, 28-Aug-20**
+Sound added to DOS port (needs SEAL, make target=DOSAud)
+Sound samples now in directory VMMsnd
+Vectrex manufacturer logo added
+Tweaks to support very long Vectrex cart filenames
+cartlist util added to help adding Vectrex games to ini file
 
+**v1.6.1, 19-Aug-20**
+Vectrex Support added.
+Long (scrolling) games lists supported.
+Some things may be broken...
+
+**v1.6, 08-Aug-20**
+USB-DVG support added
+Borders are optional
+Font size is selectable
+Sound effects added
+Probably some other stuff as well
+
+**v1.5.1, 14-Feb-20**
+Added Screen Test Patterns
 
 **v1.5, 09-Feb-2020**
-
 New features:
 
 Updated Linux version to use SDL 2
