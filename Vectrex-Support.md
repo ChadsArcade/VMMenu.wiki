@@ -1,6 +1,6 @@
 Vectrex support was added to VMMenu in v1.6.1
 
-![Vectrex Support](https://raw.githubusercontent.com/ChadsArcade/VMMenu/pics/VectrexSupport.png)
+![Vectrex Support](https://raw.githubusercontent.com/ChadsArcade/VMMenu/master/pics/VectrexSupport.png)
 
 AdvMess supports the USB-DVG board and allows the playing of emulated Vectrex games on a vector monitor.
 
